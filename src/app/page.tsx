@@ -2,31 +2,11 @@ import HeroBackground from "@/components/HeroBackground";
 import Navbar from "@/components/Navbar";
 import BrandVideo from "@/components/BrandVideo";
 import Reveal from "@/components/Reveal";
+import SolutionServices from "@/components/SolutionServices";
 import HowWeWork from "@/components/HowWeWork";
 import About from "@/components/About";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
-
-const solutions = [
-  {
-    number: "01",
-    title: "Experiencia digital",
-    description:
-      "Sitios web, cartas digitales y reservas que conectan tu marca con tus clientes.",
-  },
-  {
-    number: "02",
-    title: "Operación conectada",
-    description:
-      "Software e integraciones diseñados alrededor de la forma en que trabaja tu equipo.",
-  },
-  {
-    number: "03",
-    title: "Datos y automatización",
-    description:
-      "Información clara y menos tareas repetitivas para gestionar mejor tu negocio.",
-  },
-];
 
 export default function Home() {
   return (
@@ -86,27 +66,7 @@ export default function Home() {
           Cada detalle, conectado.
         </h2>
 
-        <div className="mt-8 grid grid-cols-[repeat(auto-fit,minmax(min(100%,16rem),1fr))] gap-5 md:mt-12">
-          {solutions.map((solution, index) => (
-            <Reveal
-              key={solution.number}
-              delay={index * 0.1}
-              className="h-full min-w-0"
-            >
-              <article className="solution-card h-full rounded-2xl p-8">
-                <span className="solution-mark" aria-hidden="true" />
-
-                <h3 className="mt-6 text-2xl font-medium">
-                  {solution.title}
-                </h3>
-
-                <p className="mt-4 leading-relaxed text-white/70">
-                  {solution.description}
-                </p>
-              </article>
-            </Reveal>
-          ))}
-        </div>
+        <SolutionServices />
       </section>
 
       <HowWeWork />
