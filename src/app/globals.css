@@ -583,28 +583,26 @@ html:has(.site-nav) {
 }
 
 .glass-light.service-ribbon {
-  border-width: 0 1px 0 0;
+  border-width: 0;
   box-shadow: none;
 }
 
-.service-card {
-  border-radius: 0 var(--radius-xl) var(--radius-xl) 0;
-  --photo-position: 65%;
-}
+@media (width >= 40rem) {
+  .service-card {
+    border-radius: 0 var(--radius-xl) var(--radius-xl) 0;
+  }
 
-.service-card[data-ribbon-side="right"] {
-  justify-content: flex-end;
-  border-radius: var(--radius-xl) 0 0 var(--radius-xl);
-  --photo-position: 35%;
-}
+  .glass-light.service-ribbon {
+    border-right-width: 1px;
+  }
 
-.service-card[data-ribbon-side="right"] > .service-ribbon {
-  border-width: 0 0 0 1px;
-}
+  .service-card[data-ribbon-side="right"] {
+    justify-content: flex-end;
+    border-radius: var(--radius-xl) 0 0 var(--radius-xl);
+  }
 
-@media (width < 40rem) {
-  .service-photo {
-    object-position: var(--photo-position) center;
+  .service-card[data-ribbon-side="right"] > .service-ribbon {
+    border-width: 0 0 0 1px;
   }
 }
 
