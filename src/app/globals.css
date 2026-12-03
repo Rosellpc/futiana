@@ -9,7 +9,7 @@
   --color-paper: #f1eee7;
   --color-copper: #e6a76d;
   --color-copper-dark: #b96e3d;
-  --color-muted: #aaa69c;
+  --color-muted: #cfcbc4;
   --second-option-color-brand: #b84b31;
 
 
@@ -19,7 +19,7 @@
   --glass-dark-webkit-filter: blur(20px) saturate(125%);
 
   /* Vidrio para las crads de soluciones original. */
-  --glass-light-bg: rgb(23 23 21 / 40%);
+  --glass-light-bg: rgb(23 23 21 / 45%);
   --glass-light-filter: blur(3px);
 
     /* Vidrio blanco original. Para recuperarlo, cambia glass por glass-light
