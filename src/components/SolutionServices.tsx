@@ -10,7 +10,7 @@ function ServiceCard({ service }: { service: Service }) {
   return (
     <article className="my-5 lg:my-30">
       <h4
-        className={`mb-[50px] text-[1.375rem] leading-tight font-semibold tracking-tight text-balance wrap-break-word text-[var(--color-mute)] lg:text-2xl ${ribbonOnRight ? "sm:text-right" : "text-left"}`}
+        className={`mb-[50px] mt-[50px] text-[1.375rem] leading-tight font-semibold tracking-tight text-balance wrap-break-word text-[var(--color-mute)] lg:text-2xl ${ribbonOnRight ? "sm:text-right" : "text-left"}`}
       >
         {service.title}
       </h4>
@@ -27,7 +27,7 @@ function ServiceCard({ service }: { service: Service }) {
             className={service.showFullImage ? "object-contain" : "object-cover"}
           />
         </div>
-        <div className="glass-light service-ribbon relative flex flex-col justify-center text-[var(--color-muted)] max-sm:mx-3 max-sm:-mt-6 max-sm:gap-3 max-sm:rounded-xl max-sm:p-4 sm:w-2/5 sm:max-w-[18rem] sm:gap-[40px] sm:px-[15px] sm:pb-[100px] lg:w-[28%]">
+        <div className="glass-light service-ribbon relative flex flex-col justify-center text-[var(--color-muted)] max-sm:mx-3 max-sm:-mt-[54px] max-sm:gap-3 max-sm:rounded-xl max-sm:p-4 sm:w-2/5 sm:max-w-[18rem] sm:gap-[40px] sm:px-[15px] sm:pb-[100px] lg:w-[28%]">
           {service.paragraphs.map((paragraph) => (
             <p key={paragraph} className="text-sm leading-relaxed text-pretty">{paragraph}</p>
           ))}
