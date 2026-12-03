@@ -82,16 +82,14 @@ export default function HowWeWork() {
             id="process-title"
             className="mt-4 text-4xl font-semibold leading-tight tracking-tight md:text-5xl"
           >
-            Primero entendemos tu restaurante.
+            Antes de proponer cambios,
             <span className="block text-white/60">
-              Después diseñamos su siguiente paso.
+              entendemos tu negocio.
             </span>
           </h2>
 
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-white/75">
-            La tecnología empieza por escuchar. Conectamos las
-            necesidades de tu negocio con soluciones que tienen sentido
-            para tu equipo y tus clientes.
+            No partimos de soluciones prefabricadas. Conocemos cómo trabajas, analizamos tus números y definimos contigo qué conviene mejorar, construir o transformar.
           </p>
         </header>
 

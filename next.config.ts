@@ -6,7 +6,7 @@ const nextConfig: NextConfig = {
   partialPrefetching: true,
   turbopack: {
     rules: {
-      "*.css": {
+      "utilities.css": {
         loaders: ["@tailwindcss/turbopack"],
         as: "*.css",
       },

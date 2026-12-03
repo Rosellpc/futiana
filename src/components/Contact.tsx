@@ -10,7 +10,11 @@ const services = [
   "Reservas y pedidos",
   "Software a medida",
   "Automatización e IA",
-  "Datos e integraciones",
+  "Consultoría",
+  "Concepto y estrategia",
+  "Desarrollo de cartas",
+  "Costeo",
+  "Food design"
 ];
 
 export default function Contact() {
@@ -85,7 +89,7 @@ export default function Contact() {
 
             <div className="mt-10 border-t border-white/15 pt-6">
               <p className="text-sm font-medium">
-                ADN de software. Esencia gastronómica.
+                Aplica tecnología a tu negocio hoy.
               </p>
 
               <p className="mt-3 text-sm leading-relaxed text-white/60">

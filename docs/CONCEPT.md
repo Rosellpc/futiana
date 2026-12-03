@@ -1,6 +1,10 @@
 # Futiana
 
+Futiana es una agencia de desarrollo de software especializada en soluciones tecnológicas para la industria de alimentos y bebidas.
+
 *Tecnología y estrategia para alimentos y bebidas, con una visión integral de tu negocio.*
+
+
 
 ## Concepto de marca
 
