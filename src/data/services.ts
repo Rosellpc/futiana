@@ -35,7 +35,7 @@ export const serviceCategories = [
       {
         number: 4,
         title: "Concepto y estrategia de marca",
-        image: "Peruvian restaurant brand moodboard.png",
+        image: "Concept-Estrategy.jpeg",
         paragraphs: [
           "Definimos qué representa tu marca, a quién se dirige y qué hace valiosa su propuesta. Traducimos esa identidad en criterios que orienten tu oferta, tu servicio y tu comunicación, desde la carta de alimentos y bebidas hasta tu presencia digital."
         ]

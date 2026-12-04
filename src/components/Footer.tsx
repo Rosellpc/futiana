@@ -95,17 +95,20 @@ export default function Footer() {
             className="flex flex-wrap gap-x-6 gap-y-3"
           >
             <Link
-              href="/legal#terminos"
+              href="/legal/terminos-y-condiciones"
               className="text-xs text-white/65 underline-offset-4 hover:text-white hover:underline"
             >
               Términos y condiciones
             </Link>
 
             <Link
-              href="/legal#privacidad"
+              href="/legal/aviso-de-privacidad"
               className="text-xs text-white/65 underline-offset-4 hover:text-white hover:underline"
             >
               Aviso de privacidad
+            </Link>
+            <Link href="/legal/libro-de-reclamaciones" className="text-xs text-white/75 underline underline-offset-4">
+              Libro de Reclamaciones
             </Link>
           </nav>
         </div>
